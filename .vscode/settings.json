@@ -1,0 +1,11 @@
+{
+  "java.import.maven.enabled": false,
+  "java.project.sourcePaths": [
+    "proj0",
+    "lab2",
+    "Practice"
+  ],
+  "java.project.referencedLibraries": [
+    "library-sp21/javalib/**/*.jar"
+  ]
+}
